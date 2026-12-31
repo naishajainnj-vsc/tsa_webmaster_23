@@ -5,28 +5,14 @@
 
 nav {
   background-color: #1a3225;
-  padding: 12px 30px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.logo {
-  font-family: "Montserrat", sans-serif;
-  font-size: 28px;
-  font-weight: 900;
-  letter-spacing: 3px;
-  color: white;
-  text-decoration: none;
+  padding: 0.3rem;
 }
 
 nav ul {
   list-style: none;
   display: flex;
-  align-items: center;
-  gap: 15px;
-  margin: 0;
-  padding: 0;
+  gap: 2rem;
+  justify-content: center;
 }
 
 nav ul li a {

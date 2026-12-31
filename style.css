@@ -36,5 +36,5 @@ nav ul li a:hover {
   height: 50vh;
   object-fit: cover;
   object-position: center;
-  filter: brightness(60%);
+  filter: brightness(40%);
 }

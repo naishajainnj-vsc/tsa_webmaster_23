@@ -6,6 +6,9 @@
 nav {
   background-color: #b9a4e8;
   padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
 
 nav ul {

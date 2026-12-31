@@ -36,4 +36,5 @@ nav ul li a:hover {
   height: 50vh;
   object-fit: cover;
   display: block;
+  object-fit: contain;
 }

@@ -7,13 +7,11 @@ nav {
   background-color: #b9a4e8;
   padding: 0.3rem;
 }
-
 nav ul {
   list-style: none; 
   display: flex; 
   gap: 2rem; 
   justify-content: center; 
-}
 
 nav ul li a {
   color: black;

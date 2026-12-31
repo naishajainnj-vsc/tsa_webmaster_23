@@ -82,23 +82,18 @@ nav ul li a:hover {
   box-sizing: border-box;
 }
 
-.dashboard-info {
-  display: flex;
-  justify-content: space-around;
-  text-align: center;
+.section-progress {
   margin-bottom: 35px;
+  text-align: left;
 }
 
-.stat h2 {
+.section-progress h2 {
+  font-family: sans-serif;
   font-size: 22px;
 }
 
-.stat p {
-  font-size: 18px;
-}
-
-.progress-container {
-  text-align: center;
+.section-progress p {
+  font-size: 16px;
 }
 
 .progress-bar {
@@ -111,11 +106,18 @@ nav ul li a:hover {
 
 .progress-fill {
   background-color: #b9a4e8;
-  width: 60%;
   height: 100%;
   border-radius: 20px;
 }
 
-.progress-container p {
-  font-size: 16px;
+#progress-concepts {
+  width: 60%;
+}
+
+#progress-tools {
+  width: 40%;
+}
+
+#progress-ethics {
+  width: 25%;
 }

@@ -165,12 +165,12 @@ body {
 }
 
 .mission h3 {
-  font-size: 23px;
+  font-size: 20px;
   margin-bottom: 15px;
 }
 
 .mission p {
-  font-size: 15px;
+  font-size: 12px;
   line-height: 1.8;
   margin: 0;
 }
@@ -182,11 +182,11 @@ body {
 .contact h2 {
   font-size: 25px;
   margin-top: 0;
-  margin-bottom: 20px;
+  margin-bottom: 17px;
 }
 
 .contact p {
-  font-size: 15px;
+  font-size: 12px;
   margin: 12px 0;
 }
 

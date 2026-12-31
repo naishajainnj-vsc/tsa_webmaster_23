@@ -27,8 +27,8 @@ nav ul li a {
 }
 
 nav ul li a:hover {
-  background-color: rgba(91, 143, 185, 0.2);
-  border-bottom: 3px solid #5B8FB9;
+  background-color: rgba(139, 120, 184, 0.2);
+  border-bottom: 3px solid #8B78B8;
 }
 
 .hero {

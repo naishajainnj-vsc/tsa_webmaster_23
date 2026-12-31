@@ -1,7 +1,18 @@
-body {
-  background: linear-gradient(
-    to bottom,
-    #e3ffd9,
-    #d1ffbd
-  );
+/* The navigation bar at the top of the page */
+nav {
+  background-color: #1a3225;
+  padding: 0.3rem;
+}
+
+nav ul {
+  list-style: none; 
+  display: flex; 
+  gap: 2rem; 
+  justify-content: center; 
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
 }

@@ -4,8 +4,8 @@
 }
 
 nav {
-  background-color: #b9a4e8;
-  padding: 2rem;
+  background-color: #1a3225;
+  padding: 12px 30px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -21,10 +21,10 @@ nav {
 }
 
 nav ul {
-  list-style: none; 
-  display: flex; 
-  gap: 1rem; 
-  justify-content: flex-end; 
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 15px;
   margin: 0;
   padding: 0;
 }

@@ -1,1 +1,5 @@
-
+nav ul {
+  display: flex; /* lines up the nav links in a row */
+  gap: 2rem; /* space between each link */
+  justify-content: center; /* centers the links */
+}

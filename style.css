@@ -3,20 +3,34 @@
   padding: 0;
 }
 
+nav {
+  background-color: #b9a4e8;
+  padding: 0.3rem;
+  font-family: "Nunito", sans-serif;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 1rem;
+}
+
 nav ul li a {
-  color: black;
+  display: inline-block;
+  color: white;
   text-decoration: none;
   font-size: 16px;
   font-family: "Nunito", sans-serif;
   padding: 10px 16px;
   border-radius: 6px;
-  border-bottom: 3px solid transparent;
   transition: all 0.3s ease;
 }
 
 nav ul li a:hover {
-  background-color: rgba(139, 120, 184, 0.2);
-  border-bottom: 3px solid #8B78B8;
+  background-color: #6b4b9b;
+  color: white;
 }
 
 .hero {

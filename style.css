@@ -30,9 +30,8 @@ nav ul li a {
 }
 
 nav ul li a:hover {
-  background-color: #6b4b9b;
-  border: 2px solid #4c326f;
-  transform: translateY(-3px);
+  background-color: rgba(184, 221, 245, 0.25);
+  border-bottom: 3px solid #B8DDF5;
 }
 
 .hero {

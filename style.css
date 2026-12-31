@@ -181,6 +181,7 @@ body {
 
 .contact {
   min-width: 250px;
+  text-align: right;
 }
 
 .contact h2 {

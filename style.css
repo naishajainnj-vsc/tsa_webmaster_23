@@ -61,12 +61,13 @@ nav ul li a:hover {
 
 .hero-text {
   position: absolute;
-  top: 5%;
-  left: 50%;
-  transform: translateX(-50%);
-  color: #b9a4e8;
+  top: 0;
+  left: 0;
+  width: 100%;
   text-align: center;
-  width: 90%;
+  color: red;
+  transform: none;
+  z-index: 10;
 }
 
 .hero-text h1 {

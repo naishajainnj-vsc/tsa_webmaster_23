@@ -19,18 +19,20 @@ nav ul {
 
 nav ul li a {
   display: inline-block;
-  color: white;
+  color: black;
   text-decoration: none;
   font-size: 16px;
   font-family: "Nunito", sans-serif;
   padding: 10px 16px;
   border-radius: 6px;
+  border: 2px solid transparent;
   transition: all 0.3s ease;
 }
 
 nav ul li a:hover {
   background-color: #6b4b9b;
-  color: white;
+  border: 2px solid #4c326f;
+  transform: translateY(-3px);
 }
 
 .hero {
@@ -208,7 +210,7 @@ body {
   font-size: 13px;
   margin-top: 45px;
   margin-bottom: 0;
-  border-top: 3px solid black;
+  border-top: 1px solid black;
   padding-top: 20px;
 }
 

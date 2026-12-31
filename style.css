@@ -147,7 +147,7 @@ body {
   background-color: #b9a4e8;
   color: black;
   text-align: center;
-  padding: 45px 20px;
+  padding: 45px 10%;
   font-family: sans-serif;
 }
 
@@ -155,7 +155,6 @@ body {
   font-size: 28px;
   margin-bottom: 25px;
   font-weight: 600;
-  color: black;
 }
 
 .contact-info {
@@ -163,11 +162,11 @@ body {
   justify-content: center;
   gap: 60px;
   flex-wrap: wrap;
+  margin-bottom: 35px;
 }
 
 .contact-info p {
   font-size: 16px;
-  color: black;
 }
 
 .contact-info a {
@@ -177,4 +176,24 @@ body {
 
 .contact-info a:hover {
   text-decoration: underline;
+}
+
+.mission {
+  max-width: 750px;
+  margin: 0 auto 35px;
+}
+
+.mission h3 {
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.mission p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.copyright {
+  font-size: 13px;
+  margin: 0;
 }

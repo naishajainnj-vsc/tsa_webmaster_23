@@ -69,13 +69,21 @@ nav ul li a:hover {
   width: 90%;
 }
 
-.hero-text h1 {
-  font-size: 90px;
-  margin-bottom: 15px;
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #b9a4e8;
+  text-align: center;
+  width: 90%;
 }
 
-.hero-text p {
-  font-size: 20px;
+.hero-text h1 {
+  font-family: Georgia, serif;
+  font-size: 110px;
+  letter-spacing: 5px;
+  margin-bottom: 15px;
 }
 
 .dashboard-title {

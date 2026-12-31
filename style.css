@@ -149,7 +149,7 @@ body {
 .footer {
   background-color: #b9a4e8;
   color: black;
-  padding: 70px 10% 35px;
+  padding: 45px 10% 20px;
   font-family: sans-serif;
 }
 
@@ -158,30 +158,49 @@ body {
   justify-content: space-between;
   align-items: flex-start;
   gap: 100px;
-  width: 100%;
-  margin: 0;
-  padding: 0 0 65px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding-left: 0;
+  margin-left: 0;
+}
+
+.mission {
+  padding-left: 30px;
 }
 
 .mission h3 {
   font-size: 20px;
-  margin-bottom: 25px;
+  margin-bottom: 15px;
 }
 
 .mission p {
   font-size: 12px;
-  line-height: 2;
+  line-height: 1.8;
   margin: 0;
+}
+
+.contact {
+  min-width: 250px;
 }
 
 .contact h2 {
   font-size: 20px;
-  margin-bottom: 25px;
+  margin-top: 0;
+  margin-bottom: 17px;
 }
 
 .contact p {
   font-size: 12px;
-  margin: 18px 0;
+  margin: 12px 0;
+}
+
+.contact a {
+  color: black;
+  text-decoration: none;
+}
+
+.contact a:hover {
+  text-decoration: underline;
 }
 
 .copyright {
@@ -189,7 +208,7 @@ body {
   font-size: 13px;
   margin-left: 0;
   border-top: 1px solid black;
-  padding-top: 25px;
+  padding-top: 20px;
 }
 
 /* Stacks the columns on smaller screens */

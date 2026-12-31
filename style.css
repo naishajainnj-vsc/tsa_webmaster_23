@@ -61,10 +61,10 @@ nav ul li a:hover {
 
 .hero-text {
   position: absolute;
-  top: 8%;
+  top: 5%;
   left: 50%;
-  transform: translate(-50%, -50%);
-  color: #b6a4e8;
+  transform: translateX(-50%);
+  color: #b9a4e8;
   text-align: center;
   width: 90%;
 }
@@ -75,6 +75,7 @@ nav ul li a:hover {
   letter-spacing: 5px;
   margin-bottom: 15px;
 }
+
 .dashboard-title {
   text-align: center;
   font-family: sans-serif;

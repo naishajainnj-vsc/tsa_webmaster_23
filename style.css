@@ -1,4 +1,8 @@
-/* The navigation bar at the top of the page */
+* {
+  margin: 0;
+  padding: 0;
+}
+
 nav {
   background-color: #152238;
   padding: 0.6rem;

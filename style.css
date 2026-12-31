@@ -65,7 +65,7 @@ nav ul li a:hover {
   left: 50%;
   transform: translate(-50%, -50%);
   color: #b9a4e8;
-  text-align: center;
+  text-align: top;
   width: 90%;
 }
 

@@ -150,6 +150,8 @@ body {
 .mission {
   flex: 1;
   max-width: 550px;
+  border-left: 2px solid black;
+  padding-left: 25px;
 }
 
 .mission h3 {
@@ -188,10 +190,12 @@ body {
 }
 
 .copyright {
-  text-align: center;
+  text-align: left;
   font-size: 13px;
   margin-top: 45px;
   margin-bottom: 0;
+  border-top: 1px solid black;
+  padding-top: 20px;
 }
 
 /* Stacks the columns on smaller screens */

@@ -134,7 +134,7 @@ body {
 
 .dashboard {
   background-color: #ffffc2;
-  color: white;
+  color: #333333;
   width: 100%;
   padding: 45px 10%;
   box-sizing: border-box;
@@ -144,7 +144,7 @@ body {
   text-align: center;
   font-family: sans-serif;
   font-size: 50px;
-  color: white;
+  color: #333333;
   margin-top: 0;
   margin-bottom: 50px;
 }

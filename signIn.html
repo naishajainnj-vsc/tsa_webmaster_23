@@ -1,10 +1,9 @@
-
+```html
 <!DOCTYPE html>
 <html>
 <head>
     <title>Mosaic | Sign In</title>
     <link rel="stylesheet" href="style.css">
-
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 
@@ -24,22 +23,27 @@
 
     <div class="signin-container">
         <div class="signin-box">
-            <h1>Welcome Back!</h1>
-            <p>Sign in to continue exploring Mosaic.</p>
 
-            <form>
+            <h1 id="form-title">Welcome Back!</h1>
+            <p id="form-description">Sign in to continue exploring Mosaic.</p>
+
+            <form id="auth-form">
                 <label for="email">Email</label>
                 <input type="email" id="email" placeholder="Enter your email" required>
 
                 <label for="password">Password</label>
                 <input type="password" id="password" placeholder="Enter your password" required>
 
-                <button type="submit">Sign In</button>
+                <button type="submit" id="submit-button">Sign In</button>
             </form>
 
+            <p id="auth-message"></p>
+
             <p class="signup-text">
-                Don't have an account? <a href="#">Create one</a>
+                Don't have an account?
+                <a href="#" id="toggle-auth">Create one</a>
             </p>
+
         </div>
     </div>
 
@@ -47,3 +51,4 @@
 
 </body>
 </html>
+```

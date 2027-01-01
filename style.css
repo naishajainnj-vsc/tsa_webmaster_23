@@ -876,3 +876,80 @@ body {
     font-weight: normal;
     margin: 40px 0;
 }
+
+.flip-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.flip-card {
+    height: 260px;
+    perspective: 1000px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 15px;
+}
+
+.flip-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.7s ease;
+    transform-style: preserve-3d;
+}
+
+.flip-card.flipped .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-front,
+.flip-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    border-radius: 15px;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    backface-visibility: hidden;
+}
+
+.flip-front {
+    background-color: #b9a4e8;
+    color: #241b35;
+}
+
+.flip-back {
+    background-color: #40305e;
+    color: white;
+    transform: rotateY(180deg);
+}
+
+.flip-front h2,
+.flip-back p {
+    font-family: "Montserrat", sans-serif;
+}
+
+@media (max-width: 750px) {
+    .flip-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .flip-container {
+        grid-template-columns: 1fr;
+    }
+}

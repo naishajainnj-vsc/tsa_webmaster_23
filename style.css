@@ -683,3 +683,78 @@ body {
 .omega-font {
     font-family: 'Playfair Display', serif;
 }
+
+
+.signin-container {
+    min-height: 100vh;
+    background-color: #f5f0ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Nunito", sans-serif;
+}
+
+.signin-box {
+    background-color: white;
+    width: 380px;
+    padding: 45px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+}
+
+.signin-box h1 {
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.signin-box p {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+.signin-box label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.signin-box input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    box-sizing: border-box;
+    font-family: "Nunito", sans-serif;
+    font-size: 15px;
+}
+
+.signin-box button {
+    width: 100%;
+    padding: 13px;
+    background-color: #b9a4e8;
+    border: none;
+    border-radius: 7px;
+    font-size: 17px;
+    font-family: "Nunito", sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.signin-box button:hover {
+    background-color: #9370c8;
+}
+
+.signup-text {
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+.signup-text a {
+    color: #9370c8;
+    font-weight: 700;
+    text-decoration: none;
+}
+

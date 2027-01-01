@@ -59,6 +59,21 @@ nav ul li a:hover {
   display: block;
 }
 
+.hero-title {
+  position: absolute;
+  top: 8%;
+  left: 50%;
+  transform: translateX(-50%);
+
+  color: #b9a4ec;
+  font-family: Georgia, serif;
+  font-size: 100px;
+  font-weight: bold;
+  text-align: center;
+  letter-spacing: 5px;
+  margin: 0;
+}
+
 .dashboard-title {
   text-align: center;
   font-family: sans-serif;

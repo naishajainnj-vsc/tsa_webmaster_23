@@ -509,21 +509,18 @@ body {
 }
 
 .carousel-overlay h3 {
-    font-family: Georgia, serif;
     font-size: 30px;
     color: white;
     margin-bottom: 12px;
 }
 
 .carousel-overlay p {
-    font-family: 'Nunito', sans-serif;
     font-size: 15px;
     color: #eee;
     margin-bottom: 18px;
 }
 
 .carousel-overlay span {
-    font-family: 'Nunito', sans-serif;
     color: #c9b6f5;
     font-weight: bold;
 }

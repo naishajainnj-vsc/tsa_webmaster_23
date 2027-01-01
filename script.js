@@ -1,5 +1,3 @@
-<script>
-
 const cards = document.querySelectorAll(".carousel-card");
 const dots = document.querySelectorAll(".carousel-dot");
 
@@ -76,4 +74,3 @@ dots.forEach((dot, index) => {
 
 updateCarousel();
 
-</script>

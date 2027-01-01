@@ -669,3 +669,21 @@ body {
     }
 }
 
+
+/* FIRST CARD FONT */
+.font-one {
+    font-family: Georgia, serif;
+    font-weight: bold;
+}
+
+/* SECOND CARD FONT */
+.font-two {
+    font-family: 'Courier New', monospace;
+    font-weight: normal;
+}
+
+/* THIRD CARD FONT */
+.font-three {
+    font-family: 'Times New Roman', serif;
+    font-style: italic;
+}

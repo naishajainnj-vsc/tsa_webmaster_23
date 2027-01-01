@@ -869,9 +869,10 @@ body {
 }
 
 .ethic-header {
-    color: red !important;
-    text-align: center !important;
-    font-size: 48px !important;
-}
-
+    color: #b9a4e8;
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 48px;
+    font-weight: normal;
+    margin: 40px 0;
 }

@@ -868,3 +868,10 @@ body {
     }
 }
 
+.ethic-header {
+  font-family: 'Montserrat', sans-serif;
+    font-size: 42px;
+    font-weight: 900;
+    color: #b9a4e8;
+    margin-bottom: 20px;
+}

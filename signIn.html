@@ -1,22 +1,47 @@
+
 <!DOCTYPE html>
 <html>
-  <head>
-      <title>My Website</title>
-      <link rel="stylesheet" href="style.css">
-  </head>
-  <body>
+<head>
+    <title>Mosaic | Sign In</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
     <nav>
-      <a href="index.html" class="nav-brand">Mosaic</a>
-      
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="concepts.html">Fundamental AI Concepts</a></li>
-        <li><a href="tools.html">Practical AI Tools</a></li>
-        <li><a href="ethics.html">Ethical AI Usage</a></li>
-        <li><a href="references.html">References</a></li>
-        <li><a href="signIn.html">Sign-In</a></li>
-      </ul>
+        <a href="index.html" class="nav-brand">Mosaic</a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="concepts.html">Fundamental AI Concepts</a></li>
+            <li><a href="tools.html">Practical AI Tools</a></li>
+            <li><a href="ethics.html">Ethical AI Usage</a></li>
+            <li><a href="references.html">References</a></li>
+        </ul>
     </nav>
-  </body>
+
+    <div class="signin-container">
+        <div class="signin-box">
+            <h1>Welcome Back!</h1>
+            <p>Sign in to continue exploring Mosaic.</p>
+
+            <form>
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter your password" required>
+
+                <button type="submit">Sign In</button>
+            </form>
+
+            <p class="signup-text">
+                Don't have an account? <a href="#">Create one</a>
+            </p>
+        </div>
+    </div>
+
+</body>
 </html>

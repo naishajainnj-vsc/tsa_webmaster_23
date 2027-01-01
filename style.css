@@ -263,3 +263,88 @@ body {
         font-size: 16px;
     }
 }
+
+
+/* OUR MISSION SECTION */
+
+.mission-section {
+    background-color: black;
+    color: white;
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.mission-section h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 42px;
+    font-weight: 900;
+    color: #b9a4e8;
+    margin-bottom: 20px;
+}
+
+.mission-intro {
+    font-family: 'Nunito', sans-serif;
+    font-size: 18px;
+    color: #cccccc;
+    max-width: 700px;
+    margin: 0 auto 55px;
+    line-height: 1.8;
+}
+
+/* THREE CARD LAYOUT */
+
+.mission-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* INDIVIDUAL CARDS */
+
+.mission-card {
+    background-color: #171717;
+    border: 1px solid #3b3150;
+    border-radius: 15px;
+    padding: 40px 28px;
+    flex: 1;
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.mission-card h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 21px;
+    color: #b9a4e8;
+    margin-bottom: 20px;
+}
+
+.mission-card p {
+    font-family: 'Nunito', sans-serif;
+    font-size: 15px;
+    color: #d0d0d0;
+    line-height: 1.8;
+}
+
+/* CARD HOVER EFFECT */
+
+.mission-card:hover {
+    transform: translateY(-8px);
+    border-color: #b9a4e8;
+    box-shadow: 0 8px 25px rgba(185, 164, 232, 0.15);
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 800px) {
+    .mission-cards {
+        flex-direction: column;
+    }
+
+    .mission-section h2 {
+        font-size: 34px;
+    }
+}
+

@@ -21,9 +21,7 @@ nav {
 }
 
 nav.scrolled {
-  background-color: rgba(185, 164, 232, 0.15);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+  background-color: rgba(185, 164, 232, 0.45);
 }
 
 .nav-brand {

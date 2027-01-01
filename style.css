@@ -10,6 +10,18 @@ nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
+  z-index: 1000;
+  transition: background-color 0.4s ease;
+}
+
+nav.scrolled {
+  background-color: rgba(185, 164, 232, 0.45);
 }
 
 .nav-brand {

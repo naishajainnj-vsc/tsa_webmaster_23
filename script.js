@@ -1,3 +1,7 @@
+// ==============================
+// CAROUSEL
+// ==============================
+
 const cards = document.querySelectorAll(".carousel-card");
 const dots = document.querySelectorAll(".carousel-dot");
 
@@ -38,23 +42,27 @@ function updateCarousel() {
 
 // NEXT BUTTON
 
-nextBtn.addEventListener("click", () => {
+if (nextBtn) {
+    nextBtn.addEventListener("click", () => {
 
-    currentIndex = (currentIndex + 1) % cards.length;
+        currentIndex = (currentIndex + 1) % cards.length;
 
-    updateCarousel();
+        updateCarousel();
 
-});
+    });
+}
 
 // PREVIOUS BUTTON
 
-prevBtn.addEventListener("click", () => {
+if (prevBtn) {
+    prevBtn.addEventListener("click", () => {
 
-    currentIndex = (currentIndex - 1 + cards.length) % cards.length;
+        currentIndex = (currentIndex - 1 + cards.length) % cards.length;
 
-    updateCarousel();
+        updateCarousel();
 
-});
+    });
+}
 
 // DOT NAVIGATION
 
@@ -70,13 +78,23 @@ dots.forEach((dot, index) => {
 
 });
 
-// INITIALIZE
+// INITIALIZE CAROUSEL
 
-updateCarousel();
+if (cards.length > 0) {
+    updateCarousel();
+}
+
+
+// ==============================
+// ETHICS FLIP CARDS
+// ==============================
 
 document.querySelectorAll(".flip-card").forEach(card => {
-    card.addEventListener("click", () => {
-        card.classList.toggle("flipped");
-    });
-});
 
+    card.addEventListener("click", () => {
+
+        card.classList.toggle("flipped");
+
+    });
+
+});

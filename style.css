@@ -89,7 +89,9 @@ nav ul li a:hover {
 
 .ethic-title {
   position: absolute;
-  transform: translateX(-50%);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
 
   color: white;
   font-family: Georgia, serif;

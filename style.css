@@ -87,6 +87,21 @@ nav ul li a:hover {
   padding-top:80px;
 }
 
+.ethic-title {
+  position: absolute;
+  top: 8%;
+  left: 50%;
+  transform: translateX(-50%);
+
+  color: #b9a4ec;
+  font-family: Georgia, serif;
+  font-size: 120px;
+  font-weight: normal;
+  text-align: center;
+  letter-spacing: 5px;
+  margin: 0;
+}
+
 .hero-subtitle {
   position: absolute;
   top: 60%;

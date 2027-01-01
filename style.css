@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Montserrat:wght@400;700&family=Playfair+Display:wght@400;700&display=swap');
+
 * {
   margin: 0;
   padding: 0;
@@ -670,20 +672,17 @@ body {
 }
 
 
-/* FIRST CARD FONT */
-.font-one {
-    font-family: "Comic Sans MS", cursive;
-    font-weight: bold;
+/* Aries Robotics */
+.aries-font {
+    font-family: 'Orbitron', sans-serif;
 }
 
-/* SECOND CARD FONT */
-.font-two {
-    font-family: 'Courier New', monospace;
-    font-weight: normal;
+/* UXL */
+.uxl-font {
+    font-family: 'Montserrat', sans-serif;
 }
 
-/* THIRD CARD FONT */
-.font-three {
-    font-family: 'Times New Roman', serif;
-    font-style: italic;
+/* Omega Academy */
+.omega-font {
+    font-family: 'Playfair Display', serif;
 }

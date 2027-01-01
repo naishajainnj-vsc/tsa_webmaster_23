@@ -224,7 +224,7 @@ body {
     height: 100%;
     object-fit: cover;
     object-position: center;
-    filter: brightness(50%);
+    filter: brightness(40%);
 }
 /* TAGLINE OVER BACKGROUND IMAGE */
 

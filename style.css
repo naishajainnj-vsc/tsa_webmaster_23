@@ -953,3 +953,152 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
+/* ETHICAL AI RADIAL DIAGRAM */
+
+.ethics-diagram {
+    width: 100%;
+    max-width: 1000px;
+    height: 720px;
+    margin: 40px auto 70px;
+    position: relative;
+}
+
+/* CONNECTING LINES */
+
+.diagram-lines {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 0;
+}
+
+.diagram-lines line {
+    stroke: #b9a4e8;
+    stroke-width: 3;
+    stroke-linecap: round;
+}
+
+/* CENTER CIRCLE */
+
+.diagram-center {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+
+    background: #40305e;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 23px;
+    font-weight: 700;
+
+    z-index: 2;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.18);
+}
+
+/* OUTER CIRCLES */
+
+.diagram-node {
+    position: absolute;
+    transform: translate(-50%, -50%);
+
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 4px solid #b9a4e8;
+
+    background: white;
+    color: #40305e;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    padding: 18px;
+    box-sizing: border-box;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+
+    cursor: pointer;
+    z-index: 3;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* HIDE WORDS INITIALLY */
+
+.diagram-node span {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+/* REVEAL WORD WHEN CLICKED */
+
+.diagram-node.active span {
+    opacity: 1;
+}
+
+/* HOVER EFFECT */
+
+.diagram-node:hover {
+    transform: translate(-50%, -50%) scale(1.06);
+    box-shadow: 0 10px 25px rgba(64, 48, 94, 0.2);
+}
+
+/* POSITIONS */
+
+.debugging {
+    left: 18%;
+    top: 21.5%;
+}
+
+.outlining {
+    left: 50%;
+    top: 14.6%;
+}
+
+.proofreading {
+    left: 82%;
+    top: 21.5%;
+}
+
+.summarizing {
+    left: 82%;
+    top: 78.5%;
+}
+
+.brainstorming {
+    left: 50%;
+    top: 85.4%;
+}
+
+.translating {
+    left: 18%;
+    top: 78.5%;
+}
+
+/* SMALL SCREENS */
+
+@media (max-width: 850px) {
+    .ethics-diagram {
+        min-width: 850px;
+        margin-left: 0;
+        margin-right: 0;
+    }
+}

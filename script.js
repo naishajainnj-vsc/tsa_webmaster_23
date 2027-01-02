@@ -98,3 +98,12 @@ document.querySelectorAll(".flip-card").forEach(card => {
     });
 
 });
+// RADIAL DIAGRAM CLICK REVEAL
+
+document.querySelectorAll(".diagram-node").forEach(node => {
+
+    node.addEventListener("click", () => {
+        node.classList.toggle("active");
+    });
+
+});

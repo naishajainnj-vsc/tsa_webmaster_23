@@ -1103,14 +1103,33 @@ body {
     }
 }
 
+
+/* GENERAL ETHICS SECTION */
+
+.general-ethics-section {
+    background-color: black;
+    width: 100%;
+    padding: 40px 0 60px;
+}
+
+.general-ethics-section .ethic-header {
+    background: transparent;
+    color: white;
+    margin: 0;
+}
+
+
+/* ETHICAL WAYS SECTION */
+
 .ethical-ways-section {
     background-color: black;
     width: 100%;
     padding: 40px 0;
 }
 
-.ethic-header {
+.ethical-ways-section .ethic-header {
     background: transparent;
     color: white;
     margin: 0;
 }
+
